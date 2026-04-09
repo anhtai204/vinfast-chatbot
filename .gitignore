@@ -1,0 +1,6 @@
+.env
+# Python virtual env
+venv/
+.venv/
+env/
+src/venv/

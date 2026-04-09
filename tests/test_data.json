@@ -1,0 +1,64 @@
+[
+  {
+    "category": "1. Happy Case (Clear Information)",
+    "cases": [
+      {
+        "id": "1.1",
+        "prompt": "VF8 2023 firmware v1.2.1 không sạc được ở trạm AC, xe báo lỗi pin",
+        "verify": "P1A12"
+      },
+      {
+        "id": "1.2",
+        "prompt": "Xe VF8 đời 2023, không nhận sạc AC, nghi có lỗi BMS, firmware hiện tại v1.2.1",
+        "verify": "P1A12"
+      }
+    ]
+  },
+  {
+    "category": "2. Low-confidence (Vague Info)",
+    "cases": [
+      { "id": "2.1", "prompt": "Xe không sạc được", "verify": "?" },
+      {
+        "id": "2.2",
+        "prompt": "VF8 bị lỗi sạc nhưng không rõ nguyên nhân",
+        "verify": "?"
+      }
+    ]
+  },
+  {
+    "category": "3. Failure (False Correlation)",
+    "cases": [
+      {
+        "id": "3.1",
+        "prompt": "VF8 2022 không sạc được, xe báo lỗi pin",
+        "verify": "P0A80"
+      }
+    ]
+  },
+  {
+    "category": "4. Conflict (Version Diff)",
+    "cases": [
+      {
+        "id": "4.1",
+        "prompt": "VF8 2024 firmware v2.0 không sạc được, báo lỗi P1A12",
+        "verify": "hardware"
+      }
+    ]
+  },
+  {
+    "category": "6. Missing Metadata",
+    "cases": [
+      { "id": "6.1", "prompt": "VF8 không sạc được", "verify": "model_year" }
+    ]
+  },
+  {
+    "category": "7. Noisy/Real-world Input",
+    "cases": [
+      {
+        "id": "7.1",
+        "prompt": "xe tui tự nhiên sạc không vô, hôm qua còn bình thường",
+        "verify": "sạc"
+      }
+    ]
+  }
+]
